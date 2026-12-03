@@ -147,7 +147,7 @@ const new_drawing_value = "__new_drawing__";
  * Your app's public address, once you've deployed it in Problem 13, such as
  * "https://your-username.github.io/animator/".
  */
-export const public_url = "";
+export const public_url = "https://lukeengstrom.github.io/CS61A/";
 
 /**
  * Set to True if you would like your app's URL included in the course gallery.
@@ -157,7 +157,7 @@ export const include_app_in_gallery = false;
 /**
  * A link to your video from Problem 14, which anyone with the link can watch.
  */
-export const video_url = "";
+export const video_url = "https://drive.google.com/file/d/1wtmrt2oA3rhrY87J6XdQ0kZ1jvOkfPFa/view?usp=sharing";
 
 /**
  * Set to True if you would like your video included in the course gallery.
@@ -800,10 +800,10 @@ export function main() {
       "Pattern match failed, no pattern matched the value.",
       {
         value: $,
-        start: 12367,
-        end: 12416,
-        pattern_start: 12378,
-        pattern_end: 12383
+        start: 12486,
+        end: 12535,
+        pattern_start: 12497,
+        pattern_end: 12502
       }
     )
   }
